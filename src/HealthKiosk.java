@@ -94,7 +94,7 @@ public class HealthKiosk {
         System.out.println("Generated ID: " + shortID);
 
         if (shortID.length() != 5) {
-            System.out.println("Invalid length");
+            System.out.println("Invalid length.");
         } else if (!Character.isLetter(shortID.charAt(0))) {
             System.out.println("Invalid: first char must be a letter");
         } else if (!Character.isDigit(shortID.charAt(1)) ||
